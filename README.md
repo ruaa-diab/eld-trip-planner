@@ -7,6 +7,8 @@ Built with Django and React for the Spotter AI full-stack assessment.
 - Live app: https://eld-trip-planner-e3wv.vercel.app
 - Loom walkthrough: https://www.loom.com/share/a18a75fff76a49e7be4d2b2e25abbf9d
 
+![Results for a trip from Chicago to Denver: 1,040 miles over 3 days, the route on a dark map and a list of stops](docs/results.jpg)
+
 ## What it does
 
 The form takes the three locations, the current cycle used (0 to 70 hours) and a start date and time, which defaults to now. Locations can be a street address, a business, a city and state, or a US ZIP code, with suggestions as you type. The starting point can also come from the browser's location. Driver and carrier details are optional and only go on the log sheets.
